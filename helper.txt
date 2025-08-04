@@ -1,0 +1,3 @@
+https://api.quotable.io/random
+
+https://twitter.com/intent/tweet?text=Your+message+here&url=https://example.com
